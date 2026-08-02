@@ -1,0 +1,85 @@
+[
+  {
+    "Id": 1,
+    "ClientId": 1,
+    "TrainerId": 1,
+    "Status": 1,
+    "RequestDate": "2026-01-10T00:00:00",
+    "TrainingsPerWeek": 3,
+    "GymTraining": true,
+    "AvailableProps": []
+  },
+  {
+    "Id": 2,
+    "ClientId": 3,
+    "TrainerId": 1,
+    "Status": 3,
+    "RequestDate": "2025-11-01T00:00:00",
+    "TrainingsPerWeek": 2,
+    "GymTraining": false,
+    "AvailableProps": [
+      {
+        "Id": 1,
+        "Name": "Yoga Mat"
+      },
+      {
+        "Id": 2,
+        "Name": "Resistance Band"
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "ClientId": 2,
+    "TrainerId": 2,
+    "Status": 1,
+    "RequestDate": "2026-02-01T00:00:00",
+    "TrainingsPerWeek": 4,
+    "GymTraining": false,
+    "AvailableProps": [
+      {
+        "Id": 2,
+        "Name": "Resistance Band"
+      }
+    ]
+  },
+  {
+    "Id": 4,
+    "ClientId": 1,
+    "TrainerId": 2,
+    "Status": 0,
+    "RequestDate": "2026-07-20T00:00:00",
+    "TrainingsPerWeek": 2,
+    "GymTraining": true,
+    "AvailableProps": []
+  },
+  {
+    "Id": 5,
+    "ClientId": 2,
+    "TrainerId": 1,
+    "Status": 2,
+    "RequestDate": "2026-05-15T00:00:00",
+    "TrainingsPerWeek": 5,
+    "GymTraining": false,
+    "AvailableProps": [
+      {
+        "Id": 1,
+        "Name": "Yoga Mat"
+      },
+      {
+        "Id": 3,
+        "Name": "Jump Rope"
+      }
+    ]
+  },
+  {
+    "Id": 6,
+    "ClientId": 2,
+    "TrainerId": 2,
+    "Status": 3,
+    "RequestDate": "2025-09-05T00:00:00",
+    "TrainingsPerWeek": 3,
+    "GymTraining": true,
+    "AvailableProps": []
+  }
+]

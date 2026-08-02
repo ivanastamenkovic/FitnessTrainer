@@ -1,0 +1,144 @@
+[
+  {
+    "Specialty": "Powerlifting",
+    "License": 3,
+    "LicenseDisplay": "NSCA - National Strength and Conditioning Association",
+    "Biography": "Certified strength and conditioning coach with 8 years of experience.",
+    "Ratings": [
+      {
+        "Id": 1,
+        "ClientId": 3,
+        "TrainerId": 1,
+        "TrainingId": 2,
+        "ExerciseId": 1,
+        "Type": 0,
+        "Score": 4,
+        "Comment": "Solid effort",
+        "Date": "2026-06-01T10:00:00"
+      },
+      {
+        "Id": 2,
+        "ClientId": 3,
+        "TrainerId": 1,
+        "TrainingId": 2,
+        "ExerciseId": 4,
+        "Type": 0,
+        "Score": 5,
+        "Comment": null,
+        "Date": "2026-06-01T10:00:00"
+      },
+      {
+        "Id": 3,
+        "ClientId": 3,
+        "TrainerId": 1,
+        "TrainingId": 2,
+        "ExerciseId": 0,
+        "Type": 1,
+        "Score": 4,
+        "Comment": "Great progress!",
+        "Date": "2026-06-01T10:05:00"
+      },
+      {
+        "Id": 4,
+        "ClientId": 3,
+        "TrainerId": 1,
+        "TrainingId": 0,
+        "ExerciseId": 0,
+        "Type": 2,
+        "Score": 5,
+        "Comment": "Amazing trainer!",
+        "Date": "2026-06-02T09:00:00"
+      },
+      {
+        "Id": 0,
+        "ClientId": 1,
+        "TrainerId": 1,
+        "TrainingId": 0,
+        "ExerciseId": 0,
+        "Type": 2,
+        "Score": 2,
+        "Comment": "comment",
+        "Date": "2026-08-02T09:19:45.9598019+02:00"
+      },
+      {
+        "Id": 0,
+        "ClientId": 1,
+        "TrainerId": 1,
+        "TrainingId": 1,
+        "ExerciseId": 3,
+        "Type": 0,
+        "Score": 2,
+        "Comment": null,
+        "Date": "2026-08-02T09:22:12.2988516+02:00"
+      },
+      {
+        "Id": 0,
+        "ClientId": 1,
+        "TrainerId": 1,
+        "TrainingId": 1,
+        "ExerciseId": 0,
+        "Type": 1,
+        "Score": 2,
+        "Comment": "a",
+        "Date": "2026-08-02T09:22:12.2988606+02:00"
+      }
+    ],
+    "AverageRating": 3.5,
+    "Id": 1,
+    "Username": "trainer1",
+    "Password": "password",
+    "Name": "John",
+    "Surname": "Smith",
+    "DateOfBirth": "1990-05-05T00:00:00",
+    "Gender": 0
+  },
+  {
+    "Specialty": "Fitness",
+    "License": 0,
+    "LicenseDisplay": "ACE - American Council on Exercise",
+    "Biography": "Passionate about helping clients build sustainable healthy habits.",
+    "Ratings": [
+      {
+        "Id": 5,
+        "ClientId": 2,
+        "TrainerId": 2,
+        "TrainingId": 3,
+        "ExerciseId": 2,
+        "Type": 0,
+        "Score": 5,
+        "Comment": "Loved it",
+        "Date": "2026-05-01T11:00:00"
+      },
+      {
+        "Id": 6,
+        "ClientId": 2,
+        "TrainerId": 2,
+        "TrainingId": 3,
+        "ExerciseId": 0,
+        "Type": 1,
+        "Score": 5,
+        "Comment": "Loved it",
+        "Date": "2026-05-01T11:05:00"
+      },
+      {
+        "Id": 7,
+        "ClientId": 2,
+        "TrainerId": 2,
+        "TrainingId": 0,
+        "ExerciseId": 0,
+        "Type": 2,
+        "Score": 4,
+        "Comment": "Very knowledgeable",
+        "Date": "2026-05-02T09:00:00"
+      }
+    ],
+    "AverageRating": 4,
+    "Id": 2,
+    "Username": "trainer2",
+    "Password": "password",
+    "Name": "Anna",
+    "Surname": "Jacobs",
+    "DateOfBirth": "1990-12-08T00:00:00",
+    "Gender": 1
+  }
+]

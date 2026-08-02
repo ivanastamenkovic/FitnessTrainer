@@ -1,0 +1,67 @@
+[
+  {
+    "Height": 170,
+    "Weight": 70,
+    "Waist": 82,
+    "Chest": 97,
+    "Hips": 95,
+    "Arm": 27,
+    "Thigh": 55,
+    "HealthIssues": "None",
+    "TrainingsPerWeek": 4,
+    "GymTraining": true,
+    "HomePropIds": [],
+    "Id": 1,
+    "Username": "client1",
+    "Password": "password",
+    "Name": "Ann",
+    "Surname": "Johnson",
+    "DateOfBirth": "1995-03-15T00:00:00",
+    "Gender": 1
+  },
+  {
+    "Height": 182,
+    "Weight": 78,
+    "Waist": 82,
+    "Chest": 100,
+    "Hips": 98,
+    "Arm": 33,
+    "Thigh": 58,
+    "HealthIssues": "Mild knee pain",
+    "TrainingsPerWeek": 4,
+    "GymTraining": false,
+    "HomePropIds": [
+      2
+    ],
+    "Id": 2,
+    "Username": "client2",
+    "Password": "password",
+    "Name": "Marko",
+    "Surname": "Petrovic",
+    "DateOfBirth": "1998-07-22T00:00:00",
+    "Gender": 0
+  },
+  {
+    "Height": 167,
+    "Weight": 67,
+    "Waist": 66,
+    "Chest": 96,
+    "Hips": 106,
+    "Arm": 20,
+    "Thigh": 35,
+    "HealthIssues": "c-section",
+    "TrainingsPerWeek": 2,
+    "GymTraining": false,
+    "HomePropIds": [
+      1,
+      2
+    ],
+    "Id": 3,
+    "Username": "client3",
+    "Password": "password",
+    "Name": "Test",
+    "Surname": "Client",
+    "DateOfBirth": "1999-03-18T00:00:00",
+    "Gender": 0
+  }
+]

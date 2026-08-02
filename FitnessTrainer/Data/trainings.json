@@ -1,0 +1,94 @@
+[
+  {
+    "Id": 1,
+    "TrainerId": 1,
+    "ClientId": 1,
+    "TrainingExercises": [
+      {
+        "ExerciseId": 1,
+        "Repetitions": 1,
+        "Sets": 1,
+        "DurationMinutes": 20,
+        "Rating": 0,
+        "Comment": null
+      }
+    ],
+    "IsCompleted": false,
+    "CompletedDate": null,
+    "OverallRating": 0,
+    "OverallComment": null
+  },
+  {
+    "Id": 2,
+    "TrainerId": 1,
+    "ClientId": 3,
+    "TrainingExercises": [
+      {
+        "ExerciseId": 1,
+        "Repetitions": 3,
+        "Sets": 3,
+        "DurationMinutes": 20,
+        "Rating": 4,
+        "Comment": "Solid effort"
+      },
+      {
+        "ExerciseId": 4,
+        "Repetitions": 8,
+        "Sets": 4,
+        "DurationMinutes": 25,
+        "Rating": 5,
+        "Comment": null
+      }
+    ],
+    "IsCompleted": true,
+    "CompletedDate": "2026-06-01T10:00:00",
+    "OverallRating": 4,
+    "OverallComment": "Great progress!"
+  },
+  {
+    "Id": 3,
+    "TrainerId": 2,
+    "ClientId": 2,
+    "TrainingExercises": [
+      {
+        "ExerciseId": 2,
+        "Repetitions": 12,
+        "Sets": 3,
+        "DurationMinutes": 15,
+        "Rating": 5,
+        "Comment": "Loved it"
+      }
+    ],
+    "IsCompleted": true,
+    "CompletedDate": "2026-05-01T11:00:00",
+    "OverallRating": 5,
+    "OverallComment": "Loved it"
+  },
+  {
+    "Id": 4,
+    "TrainerId": 2,
+    "ClientId": 1,
+    "TrainingExercises": [
+      {
+        "ExerciseId": 3,
+        "Repetitions": 1,
+        "Sets": 1,
+        "DurationMinutes": 15,
+        "Rating": 0,
+        "Comment": null
+      },
+      {
+        "ExerciseId": 5,
+        "Repetitions": 1,
+        "Sets": 3,
+        "DurationMinutes": 10,
+        "Rating": 0,
+        "Comment": null
+      }
+    ],
+    "IsCompleted": false,
+    "CompletedDate": null,
+    "OverallRating": 0,
+    "OverallComment": null
+  }
+]

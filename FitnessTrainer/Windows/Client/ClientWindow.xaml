@@ -1,0 +1,31 @@
+﻿<Window x:Class="FitnessTrainer.Windows.Client.ClientWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FitnessTrainer.Windows.Client"
+        mc:Ignorable="d"
+        Title="Client Panel" 
+        Height="480" 
+        Width="350"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <StackPanel Margin="40">
+
+        <TextBlock Text="Client Panel" FontSize="20" Margin="0 0 0 20" Style="{StaticResource AppHeadingStyle}"/>
+
+        <Button Content="Edit Profile" Height="40" Style="{StaticResource AppButtonStyle}" Margin="0 5" Click="EditProfile_Click"/>
+
+        <Button Content="Browse Trainers" Height="40" Style="{StaticResource AppButtonStyle}" Margin="0 5" Click="BrowseTrainer_Click"/>
+
+        <Button Content="My Requests" Height="40" Style="{StaticResource AppButtonStyle}" Margin="0 5" Click="MyRequests_Click"/>
+
+        <Button Content="My Trainings" Height="40" Style="{StaticResource AppButtonStyle}" Margin="0 5" Click="MyTrainings_Click"/>
+
+        <Button Content="Open Chat" Height="40" Style="{StaticResource AppButtonStyle}" Margin="0 5" Click="OpenChat_Click"/>
+
+        <Button Content="Log Out" Height="40" Style="{StaticResource AppButtonStyle}" Margin="0 30 0 0" Click="LogOut_Click"/>
+        
+    </StackPanel>
+</Window>

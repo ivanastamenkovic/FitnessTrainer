@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 1,
+    "Name": "Morning Run",
+    "Description": "Light cardio exercise performed on a treadmill to improve endurance.",
+    "VideoUrl": "https://example.com/video1",
+    "EquipmentId": 1,
+    "PropId": null
+  },
+  {
+    "Id": 2,
+    "Name": "Resistance Band Rows",
+    "Description": "Upper body exercise targeting back muscles using a resistance band.",
+    "VideoUrl": "https://example.com/video2",
+    "EquipmentId": null,
+    "PropId": 2
+  },
+  {
+    "Id": 3,
+    "Name": "Yoga Stretch Flow",
+    "Description": "Full body stretching routine performed on a yoga mat.",
+    "VideoUrl": "https://example.com/video3",
+    "EquipmentId": null,
+    "PropId": 1
+  },
+  {
+    "Id": 4,
+    "Name": "Back Squat",
+    "Description": "Strength exercise performed using a squat rack.",
+    "VideoUrl": "https://example.com/video4",
+    "EquipmentId": 2,
+    "PropId": null
+  },
+  {
+    "Id": 5,
+    "Name": "Jump Rope Cardio",
+    "Description": "High-intensity cardio interval training using a jump rope.",
+    "VideoUrl": "https://example.com/video5",
+    "EquipmentId": null,
+    "PropId": 3
+  }
+]
